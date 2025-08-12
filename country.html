@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      href="https://fonts.googleapis.com/css?family=Nunito:200,300,regular,500,600,700,800,900"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="stylic.css" />
+    <link rel="stylesheet" href="country.css" />
+  </head>
+  <body>
+    <header class="header-container">
+      <div class="header-content">
+        <h1 class="title">Where in the World ?</h1>
+        <p><i class="fa-regular fa-moon">&nbsp;&nbsp;</i>Dark Mode</p>
+      </div>
+    </header>
+    <main>
+      <div class="country-details-container">
+        <span class="back-button" onclick="history.back()">
+        <i class="fa-solid fa-arrow-left"></i>&nbsp; Back</span
+      >
+      <div class="country-deatails">
+        <img src="" alt="flag" />
+        <div class="details-text-container">
+          <h1>Iceland</h1>
+          <div class="deatails-text">
+            <p><b>Native Name: </b><span class="native-name"></span></p>
+            <p><b>Population: </b><span class="population"></span></p>
+            <p><b>Region: </b><span class="region"></span></p>
+            <p><b>Sub Region: </b><span class="sub-region"></span></p>
+            <p><b>Capital: </b><span class="capital"></span></p>
+            <p><b>Top Level Domain: </b><span class="top-domain"></span></p>
+          </div>
+          <div class="boder-country">
+            <b>Border Countrains: </b>&nbsp;
+          </div>
+        </div>
+      </div>
+      </div>
+    </main>
+    <script src="country.js"></script>
+  </body>
+</html>
